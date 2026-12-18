@@ -2,7 +2,7 @@
 
 **Play now: https://typingspeed-game.pages.dev/**
 
-A free, fast typing game that runs in any browser. No installs, no server, no libraries. Everything lives in a single file: `typing-game.html`.
+A free, fast typing game that runs in any browser. No installs, no server, no libraries. Everything lives in a single file.
 
 ## Features
 
@@ -41,7 +41,7 @@ Words fall from the sky. Type them to blast them before they hit the ground.
 
 **Offline:**
 
-1. Download `typing-game.html`.
+1. Download `index.html`.
 2. Double-click it to open it in Chrome, Edge, Firefox or Safari.
 
 That's it.
